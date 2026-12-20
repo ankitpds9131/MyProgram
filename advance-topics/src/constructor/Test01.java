@@ -1,0 +1,8 @@
+package constructor;
+
+public class Test01 {
+	public static void main(String[] args) {
+		C c = new C();
+	}
+
+}
